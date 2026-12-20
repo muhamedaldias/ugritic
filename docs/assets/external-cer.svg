@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 590" width="980" height="590" role="img" aria-label="External test character error rate per image">
+<defs>
+<linearGradient id="copper2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C98A52"/><stop offset="1" stop-color="#8B5E34"/></linearGradient>
+</defs>
+<rect width="980" height="590" rx="20" fill="#FBF7F1"/>
+<rect x="0.75" y="0.75" width="978.5" height="588.5" rx="19" fill="none" stroke="#EADFD1" stroke-width="1.5"/>
+<text x="36" y="42" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#2B1B10">External test &#183; character error rate by image</text>
+<text x="36" y="66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#7A6655">15 matched images &#183; last.pt &#183; conf 0.15 &#183; IoU 0.5 &#183; imgsz 640 &#183; overall CER 0.860 &#183; WER 1.12</text>
+<rect x="658" y="40" width="12" height="12" rx="3" fill="#5E8B6F"/>
+<text x="676" y="51" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7A6655">at or below overall CER</text>
+<rect x="824" y="40" width="12" height="12" rx="3" fill="#B4553B"/>
+<text x="842" y="51" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7A6655">above overall CER</text>
+<line x1="218.0" y1="86" x2="218.0" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="218.0" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">0</text>
+<line x1="322.5" y1="86" x2="322.5" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="322.5" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">1</text>
+<line x1="427.0" y1="86" x2="427.0" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="427.0" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">2</text>
+<line x1="531.4" y1="86" x2="531.4" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="531.4" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">3</text>
+<line x1="635.9" y1="86" x2="635.9" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="635.9" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">4</text>
+<line x1="740.4" y1="86" x2="740.4" y2="486" stroke="#EADFD1" stroke-width="1"/>
+<text x="740.4" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">5</text>
+<text x="774.4137931034484" y="506" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#9A8672">CER</text>
+<text x="206" y="114.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404981</text>
+<rect x="218" y="103.5" width="592.07" height="13" rx="3.5" fill="#B4553B"/>
+<text x="818.07" y="114.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">5.67</text>
+<text x="206" y="140.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404993</text>
+<rect x="218" y="129.5" width="507.48" height="13" rx="3.5" fill="#B4553B"/>
+<text x="733.48" y="140.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">4.86</text>
+<text x="206" y="166.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404982</text>
+<rect x="218" y="155.5" width="391.81" height="13" rx="3.5" fill="#B4553B"/>
+<text x="617.81" y="166.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">3.75</text>
+<text x="206" y="192.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404976 - Copy</text>
+<rect x="218" y="181.5" width="378.75" height="13" rx="3.5" fill="#B4553B"/>
+<text x="604.75" y="192.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">3.62</text>
+<text x="206" y="218.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404989</text>
+<rect x="218" y="207.5" width="220.57" height="13" rx="3.5" fill="#B4553B"/>
+<text x="446.57" y="218.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">2.11</text>
+<text x="206" y="244.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404987</text>
+<rect x="218" y="233.5" width="165.43" height="13" rx="3.5" fill="#B4553B"/>
+<text x="391.43" y="244.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">1.58</text>
+<text x="206" y="270.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404977</text>
+<rect x="218" y="259.5" width="153.65" height="13" rx="3.5" fill="#B4553B"/>
+<text x="379.65" y="270.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">1.47</text>
+<text x="206" y="296.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404992</text>
+<rect x="218" y="285.5" width="128.37" height="13" rx="3.5" fill="#B4553B"/>
+<text x="354.37" y="296.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">1.23</text>
+<text x="206" y="322.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0001345123</text>
+<rect x="218" y="311.5" width="117.54" height="13" rx="3.5" fill="#B4553B"/>
+<text x="343.54" y="322.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">1.12</text>
+<text x="206" y="348.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404888</text>
+<rect x="218" y="337.5" width="86.04" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="312.04" y="348.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.82</text>
+<text x="206" y="374.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">P1180250 &#183; 496 GT</text>
+<rect x="218" y="363.5" width="73.49" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="299.49" y="374.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.70</text>
+<text x="206" y="400.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404986</text>
+<rect x="218" y="389.5" width="73.14" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="299.14" y="400.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.70</text>
+<text x="206" y="426.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000404988</text>
+<rect x="218" y="415.5" width="72.82" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="298.82" y="426.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.70</text>
+<text x="206" y="452.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000217387</text>
+<rect x="218" y="441.5" width="64.95" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="290.95" y="452.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.62</text>
+<text x="206" y="478.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#2B1B10">0000217399</text>
+<rect x="218" y="467.5" width="63.85" height="13" rx="3.5" fill="#5E8B6F"/>
+<text x="289.85" y="478.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4A3525">0.61</text>
+<line x1="307.8" y1="86" x2="307.8" y2="486" stroke="#2B1B10" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.65"/>
+<rect x="269.8" y="70" width="76" height="20" rx="10" fill="#2B1B10"/>
+<text x="307.8" y="84" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FCEEDA">overall 0.86</text>
+<line x1="36" y1="528" x2="944" y2="528" stroke="#EADFD1" stroke-width="1.5"/>
+<text x="36" y="550" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7A6655"><tspan font-weight="600" fill="#B4553B">CER &gt; 1.0</tspan> means the model emitted more signs than the reference &#8212; e.g. 0000404981: 4 ground-truth vs 28 predicted signs; 0000404993: 4 vs 23.</text>
+<text x="36" y="572" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7A6655">Dense tablets remain the hard case: P1180250 (496 GT) scored CER 0.70 with 55 TP and 441 FN &#8212; recall collapses when signs are small and crowded.</text>
+</svg>

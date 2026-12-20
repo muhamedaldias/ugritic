@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 840" width="980" height="840" role="img" aria-label="Paired sign instances by class">
+<defs>
+<linearGradient id="copper" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B87333"/><stop offset="1" stop-color="#8B5E34"/></linearGradient>
+</defs>
+<rect width="980" height="840" rx="20" fill="#FBF7F1"/>
+<rect x="0.75" y="0.75" width="978.5" height="838.5" rx="19" fill="none" stroke="#EADFD1" stroke-width="1.5"/>
+<text x="36" y="42" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#2B1B10">Paired sign instances by class</text>
+<text x="36" y="66" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#7A6655">127 images with a valid Ugaritic YOLO label &#183; 5,747 boxes in total &#183; all 30 classes present</text>
+<rect x="794" y="40" width="12" height="12" rx="3" fill="url(#copper)"/>
+<text x="812" y="51" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7A6655">&#8805; 30 boxes</text>
+<rect x="886" y="40" width="12" height="12" rx="3" fill="#B4553B"/>
+<text x="904" y="51" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#7A6655">&lt; 30 boxes</text>
+<text x="142" y="108.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">13</tspan><tspan dx="8" font-weight="600">LAMDA</tspan><tspan dx="6" fill="#B87333">/ l</tspan></text>
+<rect x="156" y="97.5" width="660.00" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="824.00" y="108.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">593</text>
+<text x="142" y="130.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">10</tspan><tspan dx="8" font-weight="600">YOD</tspan><tspan dx="6" fill="#B87333">/ y</tspan></text>
+<rect x="156" y="119.5" width="625.50" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="789.50" y="130.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">562</text>
+<text x="142" y="152.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">26</tspan><tspan dx="8" font-weight="600">TO</tspan><tspan dx="6" fill="#B87333">/ t</tspan></text>
+<rect x="156" y="141.5" width="586.54" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="750.54" y="152.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">527</text>
+<text x="142" y="174.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">16</tspan><tspan dx="8" font-weight="600">NUN</tspan><tspan dx="6" fill="#B87333">/ n</tspan></text>
+<rect x="156" y="163.5" width="511.97" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="675.97" y="174.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">460</text>
+<text x="142" y="196.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">23</tspan><tspan dx="8" font-weight="600">RASHA</tspan><tspan dx="6" fill="#B87333">/ r</tspan></text>
+<rect x="156" y="185.5" width="411.80" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="575.80" y="196.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">370</text>
+<text x="142" y="218.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">01</tspan><tspan dx="8" font-weight="600">BETA</tspan><tspan dx="6" fill="#B87333">/ b</tspan></text>
+<rect x="156" y="207.5" width="346.14" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="510.14" y="218.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">311</text>
+<text x="142" y="240.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">00</tspan><tspan dx="8" font-weight="600">ALPA</tspan><tspan dx="6" fill="#B87333">/ a</tspan></text>
+<rect x="156" y="229.5" width="321.65" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="485.65" y="240.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">289</text>
+<text x="142" y="262.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">02</tspan><tspan dx="8" font-weight="600">GAMLA</tspan><tspan dx="6" fill="#B87333">/ g</tspan></text>
+<rect x="156" y="251.5" width="317.20" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="481.20" y="262.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">285</text>
+<text x="142" y="284.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">11</tspan><tspan dx="8" font-weight="600">KAF</tspan><tspan dx="6" fill="#B87333">/ k</tspan></text>
+<rect x="156" y="273.5" width="281.59" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="445.59" y="284.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">253</text>
+<text x="142" y="306.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">21</tspan><tspan dx="8" font-weight="600">SADE</tspan><tspan dx="6" fill="#B87333">/ S</tspan></text>
+<rect x="156" y="295.5" width="247.08" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="411.08" y="306.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">222</text>
+<text x="142" y="328.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">14</tspan><tspan dx="8" font-weight="600">MEM</tspan><tspan dx="6" fill="#B87333">/ m</tspan></text>
+<rect x="156" y="317.5" width="240.40" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="404.40" y="328.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">216</text>
+<text x="142" y="350.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">22</tspan><tspan dx="8" font-weight="600">QOPA</tspan><tspan dx="6" fill="#B87333">/ q</tspan></text>
+<rect x="156" y="339.5" width="193.66" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="357.66" y="350.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">174</text>
+<text x="142" y="372.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">04</tspan><tspan dx="8" font-weight="600">DELTA</tspan><tspan dx="6" fill="#B87333">/ d</tspan></text>
+<rect x="156" y="361.5" width="190.32" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="354.32" y="372.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">171</text>
+<text x="142" y="394.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">05</tspan><tspan dx="8" font-weight="600">HO</tspan><tspan dx="6" fill="#B87333">/ h</tspan></text>
+<rect x="156" y="383.5" width="190.32" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="354.32" y="394.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">171</text>
+<text x="142" y="416.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">12</tspan><tspan dx="8" font-weight="600">SHIN</tspan><tspan dx="6" fill="#B87333">/ sh</tspan></text>
+<rect x="156" y="405.5" width="186.98" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="350.98" y="416.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">168</text>
+<text x="142" y="438.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">08</tspan><tspan dx="8" font-weight="600">HOTA</tspan><tspan dx="6" fill="#B87333">/ H</tspan></text>
+<rect x="156" y="427.5" width="159.16" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="323.16" y="438.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">143</text>
+<text x="142" y="460.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">20</tspan><tspan dx="8" font-weight="600">PU</tspan><tspan dx="6" fill="#B87333">/ p</tspan></text>
+<rect x="156" y="449.5" width="151.37" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="315.37" y="460.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">136</text>
+<text x="142" y="482.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">19</tspan><tspan dx="8" font-weight="600">AIN</tspan><tspan dx="6" fill="#B87333">/ &#x27;</tspan></text>
+<rect x="156" y="471.5" width="141.35" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="305.35" y="482.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">127</text>
+<text x="142" y="504.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">03</tspan><tspan dx="8" font-weight="600">KHA</tspan><tspan dx="6" fill="#B87333">/ kh</tspan></text>
+<rect x="156" y="493.5" width="139.12" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="303.12" y="504.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">125</text>
+<text x="142" y="526.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">27</tspan><tspan dx="8" font-weight="600">I</tspan><tspan dx="6" fill="#B87333">/ i</tspan></text>
+<rect x="156" y="515.5" width="99.06" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="263.06" y="526.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">89</text>
+<text x="142" y="548.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">09</tspan><tspan dx="8" font-weight="600">TET</tspan><tspan dx="6" fill="#B87333">/ T</tspan></text>
+<rect x="156" y="537.5" width="95.72" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="259.72" y="548.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">86</text>
+<text x="142" y="570.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">07</tspan><tspan dx="8" font-weight="600">ZETA</tspan><tspan dx="6" fill="#B87333">/ z</tspan></text>
+<rect x="156" y="559.5" width="72.34" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="236.34" y="570.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">65</text>
+<text x="142" y="592.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">06</tspan><tspan dx="8" font-weight="600">WO</tspan><tspan dx="6" fill="#B87333">/ w</tspan></text>
+<rect x="156" y="581.5" width="64.55" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="228.55" y="592.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">58</text>
+<text x="142" y="614.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">18</tspan><tspan dx="8" font-weight="600">SAMKA</tspan><tspan dx="6" fill="#B87333">/ s</tspan></text>
+<rect x="156" y="603.5" width="43.41" height="13" rx="3.5" fill="url(#copper)"/>
+<text x="207.41" y="614.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">39</text>
+<text x="142" y="636.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">28</tspan><tspan dx="8" font-weight="600">U</tspan><tspan dx="6" fill="#B87333">/ u</tspan></text>
+<rect x="156" y="625.5" width="31.16" height="13" rx="3.5" fill="#B4553B"/>
+<text x="195.16" y="636.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">28</text>
+<text x="142" y="658.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">15</tspan><tspan dx="8" font-weight="600">DHAL</tspan><tspan dx="6" fill="#B87333">/ dh</tspan></text>
+<rect x="156" y="647.5" width="27.82" height="13" rx="3.5" fill="#B4553B"/>
+<text x="191.82" y="658.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">25</text>
+<text x="142" y="680.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">25</tspan><tspan dx="8" font-weight="600">GHAIN</tspan><tspan dx="6" fill="#B87333">/ gh</tspan></text>
+<rect x="156" y="669.5" width="22.26" height="13" rx="3.5" fill="#B4553B"/>
+<text x="186.26" y="680.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">20</text>
+<text x="142" y="702.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">17</tspan><tspan dx="8" font-weight="600">ZU</tspan><tspan dx="6" fill="#B87333">/ Z</tspan></text>
+<rect x="156" y="691.5" width="14.47" height="13" rx="3.5" fill="#B4553B"/>
+<text x="178.47" y="702.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">13</text>
+<text x="142" y="724.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">29</tspan><tspan dx="8" font-weight="600">SSU</tspan><tspan dx="6" fill="#B87333">/ s2</tspan></text>
+<rect x="156" y="713.5" width="12.24" height="13" rx="3.5" fill="#B4553B"/>
+<text x="176.24" y="724.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">11</text>
+<text x="142" y="746.5" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#2B1B10"><tspan font-family="'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#9A8672">24</tspan><tspan dx="8" font-weight="600">THANNA</tspan><tspan dx="6" fill="#B87333">/ th</tspan></text>
+<rect x="156" y="735.5" width="11.13" height="13" rx="3.5" fill="#B4553B"/>
+<text x="175.13" y="746.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#4A3525">10</text>
+<line x1="36" y1="770" x2="944" y2="770" stroke="#EADFD1" stroke-width="1.5"/>
+<text x="36" y="793" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7A6655"><tspan font-weight="600" fill="#B4553B">Rare classes (&lt; 30 boxes):</tspan> THANNA 10 &#183; SSU 11 &#183; ZU 13 &#183; GHAIN 20 &#183; DHAL 25 &#183; U 28</text>
+<text x="36" y="815" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#7A6655">LAMDA : THANNA = 59 : 1 &#8212; the notebook explored inverse-frequency sampling and 180 copy-paste composites to counter this skew.</text>
+</svg>
