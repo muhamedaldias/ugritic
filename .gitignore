@@ -1,0 +1,28 @@
+# ── Trained model artifacts (distributed separately) ─────────────────────────
+model/
+*.tflite
+*.litert
+*.pt
+*.pth
+*.onnx
+
+# ── Android build artifacts ──────────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ── Python / Jupyter ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# ── OS / editor noise ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+~$*

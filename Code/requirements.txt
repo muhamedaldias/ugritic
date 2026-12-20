@@ -1,0 +1,24 @@
+# Python stack recorded in the notebook logs (Google Colab, T4 GPU, Python 3.13.15).
+# Direct training / export packages are pinned to the versions printed in
+# Code/Untitled0.ipynb (cells 50 and 58). Helper libraries are listed unpinned
+# because the notebook installs them with `!pip install <name>` cells.
+#
+# For the full Colab environment use:
+#   pip install -r Code/requirements.txt
+
+# ── Core training, evaluation and export ────────────────────────────────────
+ultralytics==8.4.146
+torch==2.11.0
+litert-torch==0.9.4
+ai-edge-litert==2.2.0
+litert-converter==0.4.0
+torchao==0.18.0
+
+# ── Notebook helpers (installed inline in the notebook) ─────────────────────
+jiwer
+gradio
+pillow
+pandas
+opencv-python
+pyyaml
+matplotlib

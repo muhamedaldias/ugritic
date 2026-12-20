@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+# Binary content — never diff or normalise
+*.JPG  binary
+*.jpg  binary
+*.jpeg binary
+*.png  binary
+*.pdf  binary
+*.ipynb -text diff
+
+# Vector figures
+*.svg  text eol=lf
+
+# Dataset labels — plain text, LF
+label/*.txt text eol=lf
+label/*.json text eol=lf
+*.md   text eol=lf
