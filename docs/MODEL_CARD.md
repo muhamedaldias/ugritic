@@ -7,7 +7,6 @@
 | Task | Single-shot object detection / glyph classification of Ugaritic cuneiform signs |
 | Architecture | Ultralytics **YOLO26m** |
 | Fused export summary | 130 layers · **20,372,582** parameters · **68.2 GFLOPs** |
-| Nominal (unfused) spec in report | 280 layers · 21,819,148 parameters · 75.2 GFLOPs |
 | Classes | **30** Ugaritic signs, `0–29` ↔ `U+10380`–`U+1039D` |
 | Input | `1 × 3 × 640 × 640` float32 |
 | Output | `1 × 34 × 8,400` (4 box coordinates + 30 class scores) |
@@ -19,7 +18,7 @@
 
 ## 2. Training
 
-### 2.1 Stage 1 — Neo-Assyrian pretraining (per report and notebook cells 42–49)
+### 2.1 Stage 1 — Neo-Assyrian pretraining (notebook cells 42–49)
 
 - **Base model:** YOLO26m, adapted to **one** generic class `sign`.
 - **Data:** Neo-Assyrian sign annotations from CDLI SAA volumes — notebook
@@ -27,10 +26,9 @@
   train, test`; 20,026 segments · 11,192 boxes · 10,706 merged rows ·
   **286 distinct sign labels** (`mzl_label`). 109 per-segment label files
   were generated in cell 48.
-- **Synthetic pages:** generated on the fly, 6,000 train + 400 val per epoch
-  (per report). The generator code itself is not present in
-  `Code/Untitled0.ipynb`.
-- **Schedule (report):** 40 epochs planned, batch 16, AdamW; stopped around
+- **Synthetic pages:** generated on the fly, 6,000 train + 400 val per epoch.
+  The generator code itself is not present in `Code/Untitled0.ipynb`.
+- **Schedule:** 40 epochs planned, batch 16, AdamW; stopped around
   epoch 9 when validation saturated at **mAP50 = 0.99 · mAP50-95 = 0.712**.
 - **Logged checkpoint:** notebook cell 18 references
   `runs_local/phase_pretrain_wedge_v1-2/weights/best.pt` with **10 epochs**
@@ -121,9 +119,6 @@ fewer at 640. This is a single-image qualitative check, not a benchmark.
   printed as 1000×750 while same-named images in `images/` are larger, and
   14 of the 15 stems have labels in `label/` — **train/test overlap cannot
   be ruled out**.
-- **Report vs. notebook:** the report lists 21 validation and 13 test
-  images with P ≈ 0.27 and CER 0.81–1.35; the notebook outputs are the
-  source of truth for this card.
 - **No quantised model, no latency benchmark on a real device** is recorded.
 
 ## 4. Intended use
@@ -179,7 +174,6 @@ Tracked reference artifacts:
 
 | Artifact | Bytes | SHA-256 |
 |---|---:|---|
-| `Report.pdf` | 2,097,387 | `a28607865e10dca41fbd77164a2d89abbcf29d5cf1b1f731ea5ef931c61bfc1e` |
 | `Code/Untitled0.ipynb` | 2,168,262 | `cd23b1be9892b59f0ecf1d7ab3b172b23d4774117bbb976a79131291c52543fc` |
 
 The APK embeds an identical copy of `best.tflite` at

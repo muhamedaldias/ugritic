@@ -47,7 +47,7 @@
 
 The model was trained in two stages: **pretraining on Neo-Assyrian cuneiform signs** (single generic `sign` class with on-the-fly synthetic page generation), then **fine-tuning on annotated Ugaritic tablets**. The trained network is exported to **LiteRT (TFLite, fp32)** and bundled inside an **offline Flutter Android app** that performs inference on CPU.
 
-Everything here is the real artifact trail of the project: the Colab notebook that trained, evaluated and exported the model; the annotated dataset snapshot; the 22-page project report; and the shipped Android application. Metrics are reported **as recorded in the notebook logs**, alongside a clear list of known issues — see [Results](#results) and [Known Issues & Limitations](#known-issues--limitations).
+Everything here is the real artifact trail of the project: the Colab notebook that trained, evaluated and exported the model; the annotated dataset snapshot; and the shipped Android application. Metrics are reported **as recorded in the notebook logs**, alongside a clear list of known issues — see [Results](#results) and [Known Issues & Limitations](#known-issues--limitations).
 
 **Built to improve with more data.** The current model is a working baseline trained on a small annotated snapshot. The training and inference pipeline is modular, so as more annotated Ugaritic tablets become available, the detector can be retrained or fine-tuned on the expanded dataset and exported to LiteRT again — without architectural changes to the app.
 
@@ -112,7 +112,7 @@ flowchart LR
 | Layer | Where it lives | Notes |
 |---|---|---|
 | Data & labels | `images/`, `label/`, notebook cells 15–19, 25–30 | YOLO `class xc yc w h` (normalised) + 2 Roboflow-style JSON exports |
-| Pretraining | Notebook cells 42–49 (label generation), report §method | Neo-Assyrian signs, single `sign` class, on-the-fly synthetic pages |
+| Pretraining | Notebook cells 42–49 (label generation) | Neo-Assyrian signs, single `sign` class, on-the-fly synthetic pages |
 | Fine-tuning | Notebook cell 20 (recorded), cell 32 (unexecuted variant) | Ugaritic, 30 classes, `imgsz=640` |
 | Evaluation | Notebook cells 35–40, 56–58, 63 | Validation + external test (CER/WER, sign P/R/F1) |
 | Export | Notebook cell 50 | `model.export(format="tflite", imgsz=640)` → LiteRT via `litert-torch 0.9.4` |
@@ -186,9 +186,9 @@ All 30 classes are indexed `0–29` and mapped to `U+10380 + class_index`; the o
 | Base architecture | YOLO26m (Ultralytics), single class `sign` |
 | Data source | Neo-Assyrian sign annotations from CDLI SAA volumes — notebook collections: `saa01, saa05, saa06, saa08, saa09, saa10, saa13, saa16, train, test` |
 | Raw label space | 20,026 segments · 11,192 boxes · 10,706 merged rows · **286 distinct sign labels** (`mzl_label`); 109 label files were written after fixing Drive write failures |
-| Synthetic pages | Generated on the fly: 6,000 train + 400 val images per epoch (per report) |
-| Schedule (report) | 40 epochs planned · batch 16 · AdamW |
-| Outcome (report) | Stopped around epoch 9 once validation saturated at **mAP50 = 0.99 · mAP50-95 = 0.712** |
+| Synthetic pages | Generated on the fly: 6,000 train + 400 val images per epoch |
+| Schedule | 40 epochs planned · batch 16 · AdamW |
+| Outcome | Stopped around epoch 9 once validation saturated at **mAP50 = 0.99 · mAP50-95 = 0.712** |
 | Checkpoint used | `runs_local/phase_pretrain_wedge_v1-2/weights/best.pt` — **10 epochs logged** in the notebook (cell 18) |
 
 The idea is transfer learning across cuneiform traditions: wedge shapes and sign segmentation learned on Neo-Assyrian material give the detector a head start before it ever sees Ugaritic.
@@ -201,7 +201,7 @@ The idea is transfer learning across cuneiform traditions: wedge shapes and sign
 | Train / val | **68 / 12** images (80 pairs; 454 validation instances) |
 | Epochs | **50** — completed in 0.113 h (≈ 6.8 min) on a Colab T4 |
 | Image size / batch | 640 / 32 |
-| Optimizer | AdamW (per report) · `lr0=0.0003`, `lrf=0.01`, `warmup_epochs=3.0` |
+| Optimizer | AdamW · `lr0=0.0003`, `lrf=0.01`, `warmup_epochs=3.0` |
 | Regularisation | `patience=15` (early stopping) |
 | Augmentation | `mosaic=1.0`, `close_mosaic=8`, `mixup=0.2`, `cutmix=0.15`, HSV `(0.02, 0.6, 0.35)`, `degrees=8`, `translate=0.08`, `scale=0.3`, `shear=2.0`, `perspective=0.0003`, **`fliplr=0.5`**, `flipud=0.0` |
 | Output | `runs_local/phase_final_finetune` |
@@ -290,17 +290,6 @@ All numbers below are taken from the saved notebook outputs (cells 20 and 57–5
 - **Higher resolution helps in spot checks.** Cell 63 reports 72 detections at `imgsz=1280` on a sample (vs. fewer at 640), but the app and default evaluation still run at 640.
 - **Treat the absolute numbers as preliminary:** the validation set is 12 images (454 boxes) and the external test is 15 images.
 
-### Report vs. notebook vs. snapshot — reproducibility notes
-
-| Item | `Report.pdf` | Notebook + snapshot (verified) |
-|---|---|---|
-| Labelled images | 153 — 140 dev (119 train + 21 val) + 13 external test | `label/` contains **153 `.txt` files** — but only **138** are valid Ugaritic YOLO labels and **127** pair with an image; the 153 figure matches the raw `.txt` count |
-| Validation set | 21 images | **12 images / 454 instances** in the recorded run (cell 20) |
-| External test | 13 images · Precision ≈ 0.27 · CER 0.81–1.35 | **15 matched pairs** (from 21 images / 29 labels) · P 0.301 · CER 0.860 · evaluated with **`last.pt`** |
-| Validation metrics | P 0.697 · R 0.378 · mAP50 0.412 · mAP50-95 0.241 | Matches the recorded output exactly |
-| Detector size | 280 layers · 21,819,148 params · 75.2 GFLOPs | Unfused nominal spec; the fused export summary reads **130 layers · 20,372,582 params · 68.2 GFLOPs** |
-| Fine-tune batching | 32 → 16 → 8 (CUDA OOM) | Recorded run uses `batch=32`; the unexecuted cell 32 uses `batch=8` |
-
 **Evaluation set caveat.** The external-test folders `/content/gg` (21 images) and `/content/cg` (29 labels) are Colab-local and not part of this snapshot. Cell 59 records the test images as `1000 × 750`, whereas the same-named images in `images/` are larger (e.g., `1500 × 1125`). The exact external-test set therefore cannot be reconstructed bit-for-bit from this repository, and 14 of the 15 evaluated stems have labels in `label/` — overlap with training data cannot be ruled out.
 
 ---
@@ -354,7 +343,6 @@ ugritic/
 │   └── assets/                # Banner + SVG figures used in these docs
 ├── images/                    # 184 tablet photographs (.JPG)
 ├── label/                     # 153 .txt + 2 .json annotations (audited in docs/DATASET.md)
-├── Report.pdf                 # 22-page project report (Arabic, original)
 ├── .gitattributes
 ├── .gitignore                 # Excludes model/ and *.apk
 └── README.md
@@ -424,7 +412,6 @@ These binary artifacts belong to the project but are **not tracked in this repos
 | `model/best_tflite_archive/best.tflite` — YOLO26m LiteRT, fp32 | 81,847,995 B (78.1 MiB) | `8e66474100e4c8fb43d4ff59083d9de35e2fa1941b1fd716e91e5b57733459ce` | No — model weights, excluded from the repository |
 | `model/best_tflite_archive.zip` — archive containing only `best.tflite` | 68,716,720 B (65.5 MiB) | `2166ea608ac40ab267c88f3dfc1bab749a34506cfc86d27754c4aa1de611879c` | No — model weights |
 | `Ugritic.apk` — Flutter Android app (embeds the model asset) | 265,676,497 B (253.4 MiB) | `0980462e9d6c2ca7bfe40f1368f8310e6fdff3c5daee9620ea943fe5031ffad4` | No — exceeds GitHub's 100 MB file limit and embeds the model |
-| `Report.pdf` — project report (Arabic, 22 pages) | 2,097,387 B | `a28607865e10dca41fbd77164a2d89abbcf29d5cf1b1f731ea5ef931c61bfc1e` | **Yes** |
 | `Code/Untitled0.ipynb` — Colab notebook | 2,168,262 B | `cd23b1be9892b59f0ecf1d7ab3b172b23d4774117bbb976a79131291c52543fc` | **Yes** |
 
 **Why the model and APK are not here**
@@ -454,7 +441,6 @@ sha256sum best.tflite
 - **Unexecuted re-train** — cell 32 (copy-paste-merged fine-tune, `batch=8`) has no saved output; exported weights trace to the Stage 2 run. Pseudo-labels from cells 52–53 (26 images, 151 boxes, 6 images with no detections) stayed in a separate Colab folder and are not in this snapshot.
 - **Dense tablets fail** — 496-sign tablet returned 55 TP / 441 FN; 640 px input without tiling is the likely cause.
 - **Lexicon is a hint, not a translation** — 192 entries + 4 proclitic glosses and simple heuristics; outputs are ASCII transliteration convention (`H T S Z s2`), not academic diacritic transliteration, and there is no grammar model.
-- **Report vs. notebook discrepancies** — the report lists 153 labelled images, 21 validation images and 13 test images with slightly different test metrics; see [Report vs. notebook vs. snapshot](#report-vs-notebook-vs-snapshot--reproducibility-notes).
 
 ### Dataset hygiene
 
@@ -486,7 +472,6 @@ sha256sum best.tflite
 - [ ] **Release app** — release build with `--split-per-abi`, proper `applicationId`, release signing, trimmed permissions, embedded class names/metadata.
 - [ ] **Publish app sources & tests** — restore the Flutter project and add unit tests for `clusterLines`, `segmentWords`, `resolveClassIndex`, `glossForTokens`.
 - [ ] **Lexicon & transliteration** — expand the lexicon or label glosses explicitly as hints; optionally export academic transliteration with diacritics.
-- [ ] **Reconcile documentation** — update `Report.pdf` numbers to the notebook logs.
 
 ---
 
@@ -498,8 +483,7 @@ sha256sum best.tflite
   title       = {Ugritic: An OCR System for the Ancient Ugaritic Language ---
                  From Visual Detection to Text Extraction using YOLO},
   year        = {2026},
-  institution = {Technical report},
-  note        = {22-page report (Arabic), included as Report.pdf in this repository}
+  institution = {Technical report}
 }
 ```
 

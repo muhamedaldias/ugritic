@@ -28,8 +28,8 @@ work.
 | Median boxes per paired label file | 25 |
 | Largest label file | `P1180250_…_rwk.txt` — 496 boxes |
 
-> **Why 153 labels but 127 pairs?** The project report counts 153 labelled
-> images, which equals the number of `.txt` files in `label/`. Only 138 of
+> **Why 153 labels but 127 pairs?** The raw count is 153 labelled image
+> files, which equals the number of `.txt` files in `label/`. Only 138 of
 > those are valid Ugaritic YOLO labels, and only 127 have a matching image
 > in `images/`. The notebook's recorded split used **80** pairs, i.e. the
 > snapshot was assembled from more than one export state.
