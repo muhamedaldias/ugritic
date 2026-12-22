@@ -15,7 +15,7 @@
 | Embedded labels | None |
 | Training framework | Ultralytics 8.4.146 · torch 2.11.0+cu128 · Python 3.13.15 |
 | Export | `litert-torch 0.9.4` · `ai-edge-litert 2.2.0` · `litert-converter 0.4.0` |
-| Status | Research prototype (graduation project) |
+| Status | Research prototype — retrainable and extensible as more annotated training data becomes available |
 
 ## 2. Training
 
@@ -186,6 +186,8 @@ The APK embeds an identical copy of `best.tflite` at
 `assets/flutter_assets/assets/models/best.tflite`.
 
 ## 7. Improvement plan
+
+The pipeline is built to be upgraded as more annotated Ugaritic training data becomes available; the steps below are the concrete next improvements.
 
 1. Clean labels and deduplicate images; split by tablet.
 2. Re-train with `fliplr=0.0` and report per-class metrics.

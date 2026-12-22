@@ -49,6 +49,8 @@ The model was trained in two stages: **pretraining on Neo-Assyrian cuneiform sig
 
 Everything here is the real artifact trail of the project: the Colab notebook that trained, evaluated and exported the model; the annotated dataset snapshot; the 22-page project report; and the shipped Android application. Metrics are reported **as recorded in the notebook logs**, alongside a clear list of known issues — see [Results](#results) and [Known Issues & Limitations](#known-issues--limitations).
 
+**Built to improve with more data.** The current model is a working baseline trained on a small annotated snapshot. The training and inference pipeline is modular, so as more annotated Ugaritic tablets become available, the detector can be retrained or fine-tuned on the expanded dataset and exported to LiteRT again — without architectural changes to the app.
+
 | | |
 |---|---|
 | **Domain** | Ancient-language OCR · digital humanities · computer vision |
@@ -298,7 +300,6 @@ All numbers below are taken from the saved notebook outputs (cells 20 and 57–5
 | Validation metrics | P 0.697 · R 0.378 · mAP50 0.412 · mAP50-95 0.241 | Matches the recorded output exactly |
 | Detector size | 280 layers · 21,819,148 params · 75.2 GFLOPs | Unfused nominal spec; the fused export summary reads **130 layers · 20,372,582 params · 68.2 GFLOPs** |
 | Fine-tune batching | 32 → 16 → 8 (CUDA OOM) | Recorded run uses `batch=32`; the unexecuted cell 32 uses `batch=8` |
-| Report metadata | Supervisor / university / date = `[يُملأ]` | PDF generated 2026-09-15 (22 pages) |
 
 **Evaluation set caveat.** The external-test folders `/content/gg` (21 images) and `/content/cg` (29 labels) are Colab-local and not part of this snapshot. Cell 59 records the test images as `1000 × 750`, whereas the same-named images in `images/` are larger (e.g., `1500 × 1125`). The exact external-test set therefore cannot be reconstructed bit-for-bit from this repository, and 14 of the 15 evaluated stems have labels in `label/` — overlap with training data cannot be ruled out.
 
@@ -453,7 +454,7 @@ sha256sum best.tflite
 - **Unexecuted re-train** — cell 32 (copy-paste-merged fine-tune, `batch=8`) has no saved output; exported weights trace to the Stage 2 run. Pseudo-labels from cells 52–53 (26 images, 151 boxes, 6 images with no detections) stayed in a separate Colab folder and are not in this snapshot.
 - **Dense tablets fail** — 496-sign tablet returned 55 TP / 441 FN; 640 px input without tiling is the likely cause.
 - **Lexicon is a hint, not a translation** — 192 entries + 4 proclitic glosses and simple heuristics; outputs are ASCII transliteration convention (`H T S Z s2`), not academic diacritic transliteration, and there is no grammar model.
-- **Report vs. notebook discrepancies** — the report lists 153 labelled images, 21 validation images and 13 test images with slightly different test metrics; see [Report vs. notebook vs. snapshot](#report-vs-notebook-vs-snapshot--reproducibility-notes). Report metadata fields (supervisor, university, date) are still `[يُملأ]`.
+- **Report vs. notebook discrepancies** — the report lists 153 labelled images, 21 validation images and 13 test images with slightly different test metrics; see [Report vs. notebook vs. snapshot](#report-vs-notebook-vs-snapshot--reproducibility-notes).
 
 ### Dataset hygiene
 
@@ -485,7 +486,7 @@ sha256sum best.tflite
 - [ ] **Release app** — release build with `--split-per-abi`, proper `applicationId`, release signing, trimmed permissions, embedded class names/metadata.
 - [ ] **Publish app sources & tests** — restore the Flutter project and add unit tests for `clusterLines`, `segmentWords`, `resolveClassIndex`, `glossForTokens`.
 - [ ] **Lexicon & transliteration** — expand the lexicon or label glosses explicitly as hints; optionally export academic transliteration with diacritics.
-- [ ] **Reconcile documentation** — update `Report.pdf` numbers to the notebook logs and fill in the placeholder metadata.
+- [ ] **Reconcile documentation** — update `Report.pdf` numbers to the notebook logs.
 
 ---
 
@@ -497,7 +498,7 @@ sha256sum best.tflite
   title       = {Ugritic: An OCR System for the Ancient Ugaritic Language ---
                  From Visual Detection to Text Extraction using YOLO},
   year        = {2026},
-  institution = {Graduation project report},
+  institution = {Technical report},
   note        = {22-page report (Arabic), included as Report.pdf in this repository}
 }
 ```
